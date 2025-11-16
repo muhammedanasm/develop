@@ -346,6 +346,7 @@
     grid-template-columns: repeat(10, 1fr);
   }
 }
+/* no */
 
 @media (max-width: 768px) {
   .question_grid {
